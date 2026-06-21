@@ -1,0 +1,35 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero-portrait",
+      "description": "Saleh Al-Dirazi portrait",
+      "imageUrl": "https://picsum.photos/seed/12/1200/800",
+      "imageHint": "islamic reciter portrait"
+    },
+    {
+      "id": "bio-scene",
+      "description": "Elegant mosque architecture",
+      "imageUrl": "https://picsum.photos/seed/45/800/600",
+      "imageHint": "islamic architecture"
+    },
+    {
+      "id": "audio-thumb-1",
+      "description": "Call to Prayer thumbnail",
+      "imageUrl": "https://picsum.photos/seed/7/400/300",
+      "imageHint": "spiritual sunrise"
+    },
+    {
+      "id": "audio-thumb-2",
+      "description": "Verses of Mercy",
+      "imageUrl": "https://picsum.photos/seed/8/400/300",
+      "imageHint": "desert night"
+    },
+    {
+      "id": "video-thumb-1",
+      "description": "Recitation live",
+      "imageUrl": "https://picsum.photos/seed/22/640/360",
+      "imageHint": "mosque interior"
+    }
+  ]
+}
